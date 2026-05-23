@@ -1,0 +1,6 @@
+{
+  "name": "Simple Calculator",
+  "description": "An elegant, simple, tactile calculator with keyboard support and calculation history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
